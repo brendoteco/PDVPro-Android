@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PDVPro" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#E63946</item>
+        <item name="android:colorPrimaryDark">#C1121F</item>
+        <item name="android:colorAccent">#E63946</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#C1121F</item>
+    </style>
+</resources>
