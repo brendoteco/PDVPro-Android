@@ -1,0 +1,14 @@
+# Build outputs
+build/
+.gradle/
+local.properties
+*.iml
+
+# Release signing - NEVER commit these
+pdvpro-release.keystore
+keystore.properties
+KEYSTORE_CREDENTIALS.txt
+
+# Android Studio
+.idea/
+*.hprof
